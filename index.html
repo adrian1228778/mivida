@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#ff2d55" />
+  <title>Para Você ❤️</title>
+
+  <!-- ✅ no teu projeto o arquivo está como "tyles.css" -->
+  <link rel="stylesheet" href="tyles.css" />
+</head>
+
+<body>
+  <!-- Fundo decorativo -->
+  <div class="bg-glow"></div>
+  <div class="noise"></div>
+
+  <!-- App -->
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="heart" aria-hidden="true"></div>
+        <div class="brand-text">
+          <div class="brand-title" id="appTitle">Para o Amor da Minha Vida</div>
+          <div class="brand-subtitle" id="appSubtitle">Feliz Dia dos Namorados ✨</div>
+        </div>
+      </div>
+
+      <button class="icon-btn" id="musicBtn" aria-label="Música">
+        <span id="musicIcon">♪</span>
+      </button>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero card">
+      <div class="hero-left">
+        <div class="pill">💌 Um aplicativo só para você</div>
+        <h1 id="heroTitle">Você é o meu lugar favorito no mundo.</h1>
+        <p id="heroText">Hoje eu quis criar algo especial… algo que seja só nosso.</p>
+
+        <div class="hero-actions">
+          <button class="btn primary" id="openLetterBtn">Ler minha carta</button>
+          <button class="btn ghost" id="openGalleryBtn">Ver lembranças</button>
+        </div>
+
+        <div class="chips" id="chips"></div>
+      </div>
+
+      <div class="hero-right">
+        <div class="polaroid">
+          <img id="heroImg" alt="Foto principal" />
+          <div class="polaroid-caption" id="heroCaption">Nós dois ❤️</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seções -->
+    <section class="grid">
+      <div class="card soft">
+        <div class="card-title">🗓️ Nossa linha do tempo</div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+
+      <div class="card soft">
+        <div class="card-title">🎁 Promessa</div>
+        <p class="muted" id="promiseText"></p>
+
+        <div class="promise">
+          <div class="promise-badge">∞</div>
+          <div>
+            <div class="promise-title" id="promiseTitle"></div>
+            <div class="promise-sub" id="promiseSub"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pergunta final -->
+    <section class="card finale">
+      <h2 id="questionTitle">Você quer ser meu amor para sempre? ❤️</h2>
+      <p class="muted" id="questionText">Prometo cuidar de você, apoiar seus sonhos e estar ao seu lado sempre.</p>
+
+      <div class="finale-actions">
+        <button class="btn primary big" id="yesBtn">Sim 💘</button>
+        <button class="btn danger big" id="noBtn">Não 😭</button>
+      </div>
+
+      <div class="tiny muted" id="hint">Dica: tenta apertar “Não”… 😏</div>
+    </section>
+
+    <footer class="footer muted">
+      Feito com amor ✨ <span id="year"></span>
+    </footer>
+  </main>
+
+  <!-- Modal: Carta -->
+  <div class="modal" id="letterModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="letterModal"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-title">💌 Minha carta para você</div>
+        <button class="icon-btn" data-close="letterModal" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="letter" id="letterContent"></div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn ghost" data-close="letterModal">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Galeria -->
+  <div class="modal" id="galleryModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="galleryModal"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-title">📸 Lembranças</div>
+        <button class="icon-btn" data-close="galleryModal" aria-label="Fechar">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="gallery" id="gallery"></div>
+
+        <div class="viewer" id="viewer">
+          <img id="viewerImg" alt="Foto ampliada" />
+          <div class="viewer-caption" id="viewerCaption"></div>
+        </div>
+      </div>
+
+      <div class="modal-foot">
+        <button class="btn ghost" data-close="galleryModal">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ✅ Música com o nome real -->
+  <audio id="bgMusic" src="assets/music.mp3" preload="auto"></audio>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
